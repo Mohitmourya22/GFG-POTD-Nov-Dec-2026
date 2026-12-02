@@ -1,4 +1,4 @@
-# GeeksforGeeks POTD - November 2026 (C++)
+# GeeksforGeeks POTD - November-December 2026 (C++)
 
 | Date | Problem Name | Difficulty | Solution |
 | :--- | :--- | :---: | :---: |
@@ -27,3 +27,10 @@
 | 23 Nov | Character at Position in Infinite String | Medium | [Code](./23%20Nov/Character_at_Position_in_Infinite_String.cpp) |
 | 24 Nov | Two Pairs with Same Sum | Medium | [Code](./24%20Nov/Two_Pairs_with_Same_Sum.cpp) |
 | 25 Nov | Geek's Destination with Special Jump | Hard | [Code](./25%20Nov/Geeks_Destination_with_Special_Jump.cpp) |
+| 26 Nov | Range Vowel Count Queries | - | [Code](./26%20Nov/Range_Vowel_Count_Queries.cpp) |
+| 27 Nov | Count Edges in Graph | Easy | [Code](./27%20Nov/Count_Edges_in_Graph.cpp) |
+| 28 Nov | Path Exists Between Two Vertices | Easy | [Code](./28%20Nov/Path_Exists_Between_Two_Vertices.cpp) |
+| 29 Nov | Minimum Edges Between Two Vertices | Easy | [Code](./29%20Nov/Minimum_Edges_Between_Two_Vertices.cpp) |
+| 30 Nov | Count Paths Between Two Vertices | Medium | [Code](./30%20Nov/Count_Paths_Between_Two_Vertices.cpp) |
+| 1 Dec | - | - | - |
+| 2 Dec | Bipartite Graph | Medium | [Code](./2%20Dec/Bipartite_Graph.cpp) |
