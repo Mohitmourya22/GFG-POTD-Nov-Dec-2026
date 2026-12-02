@@ -7,12 +7,16 @@
 using namespace std;
 
 class Solution {
-public:
+  public:
     int countEdges(vector<vector<int>> &adj) {
-        long long degreeSum = 0;
-        for (const auto &neighbors : adj) {
-            degreeSum += neighbors.size();
+        int degreeSum = 0;
+
+        // Sum the degrees of all vertices
+        for (int i = 0; i < adj.size(); i++) {
+            degreeSum += adj[i].size();
         }
-        return static_cast<int>(degreeSum / 2);
+
+        // By the Handshaking Lemma, total edges = sum of degrees / 2
+        return degreeSum / 2;
     }
 };
