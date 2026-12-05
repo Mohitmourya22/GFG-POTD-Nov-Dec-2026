@@ -36,3 +36,4 @@
 | 2 Dec | Bipartite Graph | Medium | [Code](./2%20Dec/Bipartite_Graph.cpp) |
 | 3 Dec | M-Coloring Problem | Medium | [Code](./3%20Dec/M_Coloring_Problem.cpp) |
 | 4 Dec | Directed Graph Cycle | Medium | [Code](./4%20Dec/Directed_Graph_Cycle.cpp) |
+| 5 Dec | Count Strongly Connected Components | Medium | [Code](./5%20Dec/Count_Strongly_Connected_Components.cpp) |
