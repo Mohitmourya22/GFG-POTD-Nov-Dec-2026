@@ -35,3 +35,4 @@
 | 1 Dec | - | - | - |
 | 2 Dec | Bipartite Graph | Medium | [Code](./2%20Dec/Bipartite_Graph.cpp) |
 | 3 Dec | M-Coloring Problem | Medium | [Code](./3%20Dec/M_Coloring_Problem.cpp) |
+| 4 Dec | - | - | - |
