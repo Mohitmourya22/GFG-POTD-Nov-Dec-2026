@@ -38,4 +38,5 @@
 | 4 Dec | Directed Graph Cycle | Medium | [Code](./4%20Dec/Directed_Graph_Cycle.cpp) |
 | 5 Dec | Count Strongly Connected Components | Medium | [Code](./5%20Dec/Count_Strongly_Connected_Components.cpp) |
 | 6 Dec | Ancestor Nodes in DAG | Medium | [Code](./6%20Dec/Ancestor_Nodes_in_DAG.cpp) |
+| 7 Dec | Shortest Path with at most k Nodes | - | [Code](./7%20Dec/Shortest_Path_with_at_most_k_Nodes.cpp) |
 | 8 Dec | Minimum Spanning Tree | - | [Code](./8%20Dec/Minimum_Spanning_Tree.cpp) |
