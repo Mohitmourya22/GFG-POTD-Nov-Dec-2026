@@ -40,3 +40,4 @@
 | 6 Dec | Ancestor Nodes in DAG | Medium | [Code](./6%20Dec/Ancestor_Nodes_in_DAG.cpp) |
 | 7 Dec | Shortest Path with at most k Nodes | - | [Code](./7%20Dec/Shortest_Path_with_at_most_k_Nodes.cpp) |
 | 8 Dec | Minimum Spanning Tree | - | [Code](./8%20Dec/Minimum_Spanning_Tree.cpp) |
+| 9 Dec | Minimum Weight Cycle | - | [Code](./9%20Dec/Minimum_Weight_Cycle.cpp) |
