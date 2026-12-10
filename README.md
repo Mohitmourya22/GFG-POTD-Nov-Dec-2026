@@ -41,3 +41,4 @@
 | 7 Dec | Shortest Path with at most k Nodes | - | [Code](./7%20Dec/Shortest_Path_with_at_most_k_Nodes.cpp) |
 | 8 Dec | Minimum Spanning Tree | - | [Code](./8%20Dec/Minimum_Spanning_Tree.cpp) |
 | 9 Dec | Minimum Weight Cycle | - | [Code](./9%20Dec/Minimum_Weight_Cycle.cpp) |
+| 10 Dec | Shortest Cycle | - | [Code](./10%20Dec/Shortest_Cycle.cpp) |
