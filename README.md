@@ -43,3 +43,4 @@
 | 9 Dec | Minimum Weight Cycle | - | [Code](./9%20Dec/Minimum_Weight_Cycle.cpp) |
 | 10 Dec | Shortest Cycle | - | [Code](./10%20Dec/Shortest_Cycle.cpp) |
 | 11 Dec | Graph Diameter | - | [Code](./11%20Dec/Graph_Diameter.cpp) |
+| 12 Dec | Minimum Height Roots | - | [Code](./12%20Dec/Minimum_Height_Roots.cpp) |
