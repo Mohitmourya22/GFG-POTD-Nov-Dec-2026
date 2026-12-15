@@ -44,3 +44,4 @@
 | 10 Dec | Shortest Cycle | - | [Code](./10%20Dec/Shortest_Cycle.cpp) |
 | 11 Dec | Graph Diameter | - | [Code](./11%20Dec/Graph_Diameter.cpp) |
 | 12 Dec | Minimum Height Roots | - | [Code](./12%20Dec/Minimum_Height_Roots.cpp) |
+| 16 Dec | Euler Circuit and Path | - | [Code](./16%20Dec/Euler_Circuit_and_Path.cpp) |
