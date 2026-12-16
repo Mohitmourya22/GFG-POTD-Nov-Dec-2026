@@ -8,7 +8,7 @@
 | 4 Nov | XOR of All Subarray XORs | Medium | [Code](./4%20Nov/XOR_of_All_Subarray_XORs.cpp) |
 | 5 Nov | Minimum Days | Medium | [Code](./5%20Nov/Minimum_Days.cpp) |
 | 6 Nov | Balanced Binary Tree Counter | Medium | [Code](./6%20Nov/Balanced_Binary_Tree_Counter.cpp) |
-| 7 Nov | Generate Usernames | Medium | [Code](./7%20Nov/Generate_Usernames.cpp) |
+| 7 Nov | Generate Usernames | Easy | [Code](./7%20Nov/Generate_Usernames.cpp) |
 | 8 Nov | Minimum Time with 2 Scanners | Easy | [Code](./8%20Nov/Minimum_Time_with_2_Scanners.cpp) |
 | 9 Nov | Count Group Occurrences | Easy | [Code](./9%20Nov/Count_Group_Occurrences.cpp) |
 | 10 Nov | At Least K Occurrences | Easy | [Code](./10%20Nov/At_Least_K_Occurrences.cpp) |
@@ -45,3 +45,4 @@
 | 11 Dec | Graph Diameter | - | [Code](./11%20Dec/Graph_Diameter.cpp) |
 | 12 Dec | Minimum Height Roots | - | [Code](./12%20Dec/Minimum_Height_Roots.cpp) |
 | 16 Dec | Euler Circuit and Path | - | [Code](./16%20Dec/Euler_Circuit_and_Path.cpp) |
+| 17 Dec | Graph is Tree or Not | - | [Code](./17%20Dec/Graph_is_Tree_or_Not.cpp) |
