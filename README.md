@@ -22,7 +22,7 @@
 | 18 Nov | XOR of Number Range | Easy | [Code](./18%20Nov/XOR_of_Number_Range.cpp) |
 | 19 Nov | Sort in Specific Order | Medium | [Code](./19%20Nov/Sort_in_Specific_Order.cpp) |
 | 20 Nov | Min Flips for Alternate | Easy | [Code](./20%20Nov/Min_Flips_for_Alternate.cpp) |
-| 21 Nov | Smallest Subarray Sum Greater Than x | Easy | [Code](./21%20Nov/Smallest_Subarray_Sum_Greater_Than_x.cpp) |
+| 21 Nov | Smallest Subarray Sum Greater Than x | Easy | [Code](./21%20Nov/Smallest_Subarray_Sum_Greater_than_x.cpp) |
 | 22 Nov | Longest Subarray Sum Divisible by K | Medium | [Code](./22%20Nov/Longest_Subarray_Sum_Divisible_by_K.cpp) |
 | 23 Nov | Character at Position in Infinite String | Medium | [Code](./23%20Nov/Character_at_Position_in_Infinite_String.cpp) |
 | 24 Nov | Two Pairs with Same Sum | Medium | [Code](./24%20Nov/Two_Pairs_with_Same_Sum.cpp) |
@@ -46,3 +46,4 @@
 | 12 Dec | Minimum Height Roots | - | [Code](./12%20Dec/Minimum_Height_Roots.cpp) |
 | 16 Dec | Euler Circuit and Path | - | [Code](./16%20Dec/Euler_Circuit_and_Path.cpp) |
 | 17 Dec | Graph is Tree or Not | - | [Code](./17%20Dec/Graph_is_Tree_or_Not.cpp) |
+| 18 Dec | Shortest Path from Source to Destination | - | [Code](./18%20Dec/Shortest_Path_from_Source_to_Destination.cpp) |
