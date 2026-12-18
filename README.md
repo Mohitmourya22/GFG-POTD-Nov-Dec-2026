@@ -47,3 +47,4 @@
 | 16 Dec | Euler Circuit and Path | - | [Code](./16%20Dec/Euler_Circuit_and_Path.cpp) |
 | 17 Dec | Graph is Tree or Not | - | [Code](./17%20Dec/Graph_is_Tree_or_Not.cpp) |
 | 18 Dec | Shortest Path from Source to Destination | - | [Code](./18%20Dec/Shortest_Path_from_Source_to_Destination.cpp) |
+| 19 Dec | Minimize the Heights | - | [Code](./19%20Dec/Minimize_the_Heights.cpp) |
