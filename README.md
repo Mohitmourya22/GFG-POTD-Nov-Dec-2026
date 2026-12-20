@@ -48,3 +48,4 @@
 | 17 Dec | Graph is Tree or Not | - | [Code](./17%20Dec/Graph_is_Tree_or_Not.cpp) |
 | 18 Dec | Shortest Path from Source to Destination | - | [Code](./18%20Dec/Shortest_Path_from_Source_to_Destination.cpp) |
 | 19 Dec | Minimize the Heights | - | [Code](./19%20Dec/Minimize_the_Heights.cpp) |
+| 20 Dec | Longest Common Substring | - | [Code](./20%20Dec/Longest_Common_Substring.cpp) |
