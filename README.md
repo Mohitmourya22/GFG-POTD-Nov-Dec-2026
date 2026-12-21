@@ -49,3 +49,4 @@
 | 18 Dec | Shortest Path from Source to Destination | - | [Code](./18%20Dec/Shortest_Path_from_Source_to_Destination.cpp) |
 | 19 Dec | Minimize the Heights | - | [Code](./19%20Dec/Minimize_the_Heights.cpp) |
 | 20 Dec | Longest Common Substring | - | [Code](./20%20Dec/Longest_Common_Substring.cpp) |
+| 21 Dec | Original Array from Prefix Sums | - | [Code](./21%20Dec/Original_Array_from_Prefix_Sums.cpp) |
