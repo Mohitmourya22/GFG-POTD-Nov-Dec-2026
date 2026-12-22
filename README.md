@@ -11,7 +11,7 @@
 | 7 Nov | Generate Usernames | Easy | [Code](./7%20Nov/Generate_Usernames.cpp) |
 | 8 Nov | Minimum Time with 2 Scanners | Easy | [Code](./8%20Nov/Minimum_Time_with_2_Scanners.cpp) |
 | 9 Nov | Count Group Occurrences | Easy | [Code](./9%20Nov/Count_Group_Occurrences.cpp) |
-| 10 Nov | At Least K Occurrences | Easy | [Code](./10%20Nov/At%20Least%20K%20Occurrences.cpp) |
+| 10 Nov | At Least K Occurrences | Easy | [Code](./10%20Nov/At_Least_K_Occurrences.cpp) |
 | 11 Nov | Any Duplicate Within K Distance | Easy | [Code](./11%20Nov/Any_Duplicate_Within_K_Distance.cpp) |
 | 12 Nov | Closest in BST | Medium | [Code](./12%20Nov/Closest_in_BST.cpp) |
 | 13 Nov | Common Nodes in Two BSTs | Medium | [Code](./13%20Nov/Common_Nodes_in_Two_BSTs.cpp) |
@@ -34,7 +34,7 @@
 | 30 Nov | Count Paths Between Two Vertices | Medium | [Code](./30%20Nov/Count_Paths_Between_Two_Vertices.cpp) |
 | 1 Dec | Undirected Graph Cycle | Medium | [Code](./1%20Dec/Undirected_Graph_Cycle.cpp) |
 | 2 Dec | Bipartite Graph | Medium | [Code](./2%20Dec/Bipartite_Graph.cpp) |
-| 3 Dec | M-Coloring Problem | Medium | [Code](./3%20Dec/M-Coloring_Problem.cpp) |
+| 3 Dec | M-Coloring Problem | Medium | [Code](./3%20Dec/M_Coloring_Problem.cpp) |
 | 4 Dec | Directed Graph Cycle | Medium | [Code](./4%20Dec/Directed_Graph_Cycle.cpp) |
 | 5 Dec | Count Strongly Connected Components | Medium | [Code](./5%20Dec/Count_Strongly_Connected_Components.cpp) |
 | 6 Dec | Ancestor Nodes in DAG | Medium | [Code](./6%20Dec/Ancestor_Nodes_in_DAG.cpp) |
