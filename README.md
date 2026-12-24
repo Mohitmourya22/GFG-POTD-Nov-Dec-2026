@@ -53,3 +53,4 @@
 | 22 Dec | Total Point Counts from Intervals | - | [Code](./22%20Dec/Total_Point_Counts_from_Intervals.cpp) |
 | 23 Dec | Largest Permutation with Corner Insertions | - | [Code](./23%20Dec/Largest_Permutation_with_Corner_Insertions.cpp) |
 | 24 Dec | Longest Equal Subarray with K Increments | - | [Code](./24%20Dec/Longest_Equal_Subarray_with_K_Increments.cpp) |
+| 25 Dec | Nth Term of Product Sequence | - | [Code](./25%20Dec/Nth_Term_of_Product_Sequence.cpp) |
