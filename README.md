@@ -51,3 +51,4 @@
 | 20 Dec | Longest Common Substring | - | [Code](./20%20Dec/Longest_Common_Substring.cpp) |
 | 21 Dec | Original Array from Prefix Sums | - | [Code](./21%20Dec/Original_Array_from_Prefix_Sums.cpp) |
 | 22 Dec | Total Point Counts from Intervals | - | [Code](./22%20Dec/Total_Point_Counts_from_Intervals.cpp) |
+| 23 Dec | Largest Permutation with Corner Insertions | - | [Code](./23%20Dec/Largest_Permutation_with_Corner_Insertions.cpp) |
