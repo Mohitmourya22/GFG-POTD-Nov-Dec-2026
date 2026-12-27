@@ -26,7 +26,7 @@
 | 22 Nov | Longest Subarray Sum Divisible by K | Medium | [Code](./22%20Nov/Longest_Subarray_Sum_Divisible_by_K.cpp) |
 | 23 Nov | Character at Position in Infinite String | Medium | [Code](./23%20Nov/Character_at_Position_in_Infinite_String.cpp) |
 | 24 Nov | Two Pairs with Same Sum | Medium | [Code](./24%20Nov/Two_Pairs_with_Same_Sum.cpp) |
-| 25 Nov | Geek's Destination with Special Jump | Hard | [Code](./25%20Nov/Geeks_Destination_with_Special_Jump.cpp) |
+| 25 Nov | Geek's Destination with Special Jump | Hard | [Code](./25%20Nov/Geek's_Destination_with_Special_Jump.cpp) |
 | 26 Nov | Range Vowel Count Queries | - | [Code](./26%20Nov/Range_Vowel_Count_Queries.cpp) |
 | 27 Nov | Count Edges in Graph | Easy | [Code](./27%20Nov/Count_Edges_in_Graph.cpp) |
 | 28 Nov | Path Exists Between Two Vertices | Easy | [Code](./28%20Nov/Path_Exists_Between_Two_Vertices.cpp) |
@@ -54,3 +54,4 @@
 | 23 Dec | Largest Permutation with Corner Insertions | - | [Code](./23%20Dec/Largest_Permutation_with_Corner_Insertions.cpp) |
 | 24 Dec | Longest Equal Subarray with K Increments | - | [Code](./24%20Dec/Longest_Equal_Subarray_with_K_Increments.cpp) |
 | 25 Dec | Nth Term of Product Sequence | - | [Code](./25%20Dec/Nth_Term_of_Product_Sequence.cpp) |
+| 27 Dec | Lexicographically Largest Bitonic Sequence | - | [Code](./27%20Dec/Lexicographically_Largest_Bitonic_Sequence.cpp) |
