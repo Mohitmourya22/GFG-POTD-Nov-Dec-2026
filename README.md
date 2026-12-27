@@ -54,4 +54,5 @@
 | 23 Dec | Largest Permutation with Corner Insertions | - | [Code](./23%20Dec/Largest_Permutation_with_Corner_Insertions.cpp) |
 | 24 Dec | Longest Equal Subarray with K Increments | - | [Code](./24%20Dec/Longest_Equal_Subarray_with_K_Increments.cpp) |
 | 25 Dec | Nth Term of Product Sequence | - | [Code](./25%20Dec/Nth_Term_of_Product_Sequence.cpp) |
+| 26 Dec | Minimum Deques to Sort Array | - | [Code](./26%20Dec/Minimum_Deques_to_Sort_Array.cpp) |
 | 27 Dec | Lexicographically Largest Bitonic Sequence | - | [Code](./27%20Dec/Lexicographically_Largest_Bitonic_Sequence.cpp) |
