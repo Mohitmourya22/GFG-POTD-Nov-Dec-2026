@@ -56,3 +56,4 @@
 | 25 Dec | Nth Term of Product Sequence | - | [Code](./25%20Dec/Nth_Term_of_Product_Sequence.cpp) |
 | 26 Dec | Minimum Deques to Sort Array | - | [Code](./26%20Dec/Minimum_Deques_to_Sort_Array.cpp) |
 | 27 Dec | Lexicographically Largest Bitonic Sequence | - | [Code](./27%20Dec/Lexicographically_Largest_Bitonic_Sequence.cpp) |
+| 28 Dec | Sum of Subarray Ranges | - | [Code](./28%20Dec/Sum_of_Subarray_Ranges.cpp) |
