@@ -58,3 +58,4 @@
 | 27 Dec | Lexicographically Largest Bitonic Sequence | - | [Code](./27%20Dec/Lexicographically_Largest_Bitonic_Sequence.cpp) |
 | 28 Dec | Sum of Subarray Ranges | - | [Code](./28%20Dec/Sum_of_Subarray_Ranges.cpp) |
 | 29 Dec | Minimum Subsets with Distinct | - | [Code](./29%20Dec/Minimum_Subsets_with_Distinct.cpp) |
+| 30 Dec | Bridge and Torch | - | [Code](./30%20Dec/Bridge_and_Torch.cpp) |
